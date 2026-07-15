@@ -13,7 +13,7 @@ import paymentRouter from "./routes/payment.route.js";
 
 const app= express()
 app.use(cors({
-    origin:"http://localhost:5173",
+    origin:"https://ai-interview-system-client-e3nw.onrender.com",
     credentials:true
 }))
 
