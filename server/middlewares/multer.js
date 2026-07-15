@@ -1,5 +1,8 @@
 import multer from "multer";
-
+import fs from "fs";
+if (!fs.exitsSync("public")){
+    fs.mkdirSync("public",{ recursive:true});
+}
 
 const storage= multer.diskStorage({
     destination: function (req, file , cb){
