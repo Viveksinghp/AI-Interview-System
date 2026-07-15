@@ -1,6 +1,6 @@
 import multer from "multer";
 import fs from "fs";
-if (!fs.exitsSync("public")){
+if (!fs.existsSync("public")){
     fs.mkdirSync("public",{ recursive:true});
 }
 
